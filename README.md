@@ -1,4 +1,4 @@
-# DevConnect Lab 01
+# DevConnect Lab 01 GROUP A
 
 DevConnect is a Spring Boot API for developer profiles and projects. Controllers accept and return DTOs, services validate and map requests, and Spring Data JPA persists data in PostgreSQL.
 
